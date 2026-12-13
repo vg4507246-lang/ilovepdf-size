@@ -1,0 +1,6 @@
+{
+  "name": "Size-Right PDF",
+  "description": "Free, browser-only PDF compressor to target KB/MB sizes and PDF merger for exam forms, job portals, and government uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

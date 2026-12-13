@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://sizerightpdf.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/compress-pdf/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/compress-pdf-to-100kb/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/compress-pdf-to-100kb/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/compress-pdf-to-100kb/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/compress-pdf-to-200kb/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/compress-pdf-to-200kb/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/compress-pdf-to-200kb/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/compress-pdf-to-500kb/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/compress-pdf-to-500kb/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/compress-pdf-to-500kb/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/compress-pdf-to-1mb/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/compress-pdf-to-1mb/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/compress-pdf-to-1mb/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/merge-pdf/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/merge-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/merge-pdf/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/split-pdf/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/organize-pdf/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/rotate-pdf/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/pdf-to-jpg/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/jpg-to-pdf/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/page-numbers/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/watermark-pdf/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/crop-pdf/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/flatten-pdf/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/about/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/about/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/privacy-policy/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/terms/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/terms/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/contact/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/contact/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Hindi Pages -->
+  <url>
+    <loc>https://sizerightpdf.com/hi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/hi/compress-pdf-to-100kb/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/compress-pdf-to-100kb/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/compress-pdf-to-100kb/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/hi/compress-pdf-to-200kb/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/compress-pdf-to-200kb/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/compress-pdf-to-200kb/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/hi/compress-pdf-to-500kb/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/compress-pdf-to-500kb/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/compress-pdf-to-500kb/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/hi/compress-pdf-to-1mb/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/compress-pdf-to-1mb/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/compress-pdf-to-1mb/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/hi/merge-pdf/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/merge-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/merge-pdf/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/hi/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/about/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/about/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/hi/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/privacy-policy/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/hi/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/terms/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/terms/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://sizerightpdf.com/hi/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sizerightpdf.com/contact/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://sizerightpdf.com/hi/contact/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+</urlset>
