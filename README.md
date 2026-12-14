@@ -55,7 +55,7 @@ Files never leave the user's device.
 
 ## Before Deploying
 
-Update the placeholder domain `https://sizerightpdf.com` in:
+Update the placeholder domain `https://ilovepdf.services` in:
 - `<link rel="canonical">`, `<link rel="alternate" hreflang="...">`, and `og:url` tags inside the HTML files
 - `sitemap.xml`
 - `robots.txt`

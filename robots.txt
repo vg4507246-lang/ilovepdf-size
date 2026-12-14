@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sizerightpdf.com/sitemap.xml
+Sitemap: https://ilovepdf.services/sitemap.xml
