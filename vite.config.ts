@@ -30,6 +30,7 @@ const STATIC_ENTRIES = [
   'favicon.svg',
   'robots.txt',
   'sitemap.xml',
+  'ads.txt',
 ];
 
 export default defineConfig(() => {
