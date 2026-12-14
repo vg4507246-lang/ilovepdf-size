@@ -31,6 +31,7 @@ const STATIC_ENTRIES = [
   'robots.txt',
   'sitemap.xml',
   'ads.txt',
+  '_headers',
 ];
 
 export default defineConfig(() => {
