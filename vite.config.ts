@@ -31,6 +31,7 @@ const STATIC_ENTRIES = [
   'robots.txt',
   'sitemap.xml',
   'ads.txt',
+  'sw.js',
   '_headers',
 ];
 
