@@ -986,7 +986,7 @@
         var blob = new Blob([mergedBytes], { type: 'application/pdf' });
         currentObjectUrl = URL.createObjectURL(blob);
         downloadLink.href = currentObjectUrl;
-        downloadLink.download = 'merged-size-right.pdf';
+        downloadLink.download = 'merged-ilovepdf.pdf';
 
         totalPagesEl.textContent = String(totalPages);
         totalSizeEl.textContent = formatBytes(mergedBytes.byteLength);
@@ -1731,7 +1731,7 @@
         var blob = new Blob([outBytes], { type: 'application/pdf' });
         currentObjectUrl = URL.createObjectURL(blob);
         downloadLink.href = currentObjectUrl;
-        downloadLink.download = 'images-size-right.pdf';
+        downloadLink.download = 'images-ilovepdf.pdf';
 
         resultTitle.textContent = T.imgToPdfDoneTitle;
         resultDesc.textContent = T.imgToPdfDoneDesc(queue.length, formatBytes(outBytes.byteLength));
@@ -2531,7 +2531,7 @@
         return;
       }
 
-      var subject = encodeURIComponent('Size-Right PDF Inquiry from ' + name);
+      var subject = encodeURIComponent('ilovepdf Inquiry from ' + name);
       var body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
       mailtoLink.href = 'mailto:hello@sizerightpdf.com?subject=' + subject + '&body=' + body;
       mailtoLink.hidden = false;

@@ -1,4 +1,4 @@
-# Size-Right PDF
+# ilovepdf
 
 A free, static, browser-only PDF toolkit for compressing PDFs under exact KB/MB limits, merging, splitting, organizing, rotating, watermarking, cropping, flattening, and converting PDFs. Built with plain HTML, CSS, and JavaScript—no build step required.
 
